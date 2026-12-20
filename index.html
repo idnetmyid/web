@@ -1,0 +1,1992 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#061226">
+  <meta name="description" content="IDNET.MY.ID menyediakan solusi jaringan, infrastruktur IT, pengembangan sistem, serta layanan internet WiFi dan Fiber Optic di Tasikmalaya.">
+
+    <!-- SEO: Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="id_ID">
+  <meta property="og:site_name" content="IDNET.MY.ID">
+  <meta property="og:title" content="IDNET.MY.ID — Technology &amp; IT Infrastructure Solutions">
+  <meta property="og:description" content="IDNET.MY.ID menyediakan solusi jaringan, infrastruktur IT, pengembangan sistem, serta layanan internet WiFi dan Fiber Optic di Tasikmalaya.">
+  <meta property="og:url" content="https://www.idnet.my.id/">
+  <meta property="og:image" content="https://www.idnet.my.id/assets/og-idnet.jpg">
+  <meta property="og:image:width" content="1536">
+  <meta property="og:image:height" content="862">
+  <meta property="og:image:alt" content="IDNET.MY.ID — Technology &amp; IT Infrastructure Solutions">
+  <link rel="canonical" href="https://www.idnet.my.id/">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://www.idnet.my.id/#organization",
+        "name": "IDNET.MY.ID",
+        "url": "https://www.idnet.my.id/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://www.idnet.my.id/assets/idnet-logo.webp"
+        },
+        "description": "IDNET.MY.ID menyediakan solusi jaringan, infrastruktur IT, pengembangan sistem, serta layanan internet WiFi dan Fiber Optic di Tasikmalaya."
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://www.idnet.my.id/#website",
+        "url": "https://www.idnet.my.id/",
+        "name": "IDNET.MY.ID",
+        "publisher": {
+          "@id": "https://www.idnet.my.id/#organization"
+        },
+        "inLanguage": "id-ID"
+      }
+    ]
+  }
+  </script>
+  
+  <title>IDNET.MY.ID — Technology &amp; IT Infrastructure Solutions</title>
+
+  <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Existing stylesheet -->
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    :root {
+      --id-bg: #050d1b;
+      --id-bg-2: #08172b;
+      --id-panel: rgba(13, 31, 54, .78);
+      --id-text: #edf6ff;
+      --id-muted: #a4b7cc;
+      --id-blue: #278bff;
+      --id-cyan: #27d5ee;
+      --id-line: rgba(132, 184, 229, .16);
+      --id-radius: 20px;
+      --id-max: 1180px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 76px;
+    }
+
+    body {
+      margin: 0;
+      color: var(--id-text);
+      background:
+        radial-gradient(circle at 78% 7%, rgba(20, 115, 211, .16), transparent 28rem),
+        radial-gradient(circle at 5% 42%, rgba(20, 181, 218, .08), transparent 26rem),
+        var(--id-bg);
+      font-family: Inter, system-ui, sans-serif;
+      line-height: 1.65;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    button {
+      font: inherit;
+    }
+
+    .id-container {
+      width: min(var(--id-max), calc(100% - 44px));
+      margin-inline: auto;
+    }
+
+    .id-section {
+      padding: 8px 0;
+      position: relative;
+    }
+
+    .id-section.alt {
+      background: linear-gradient(
+        180deg,
+        rgba(9, 25, 44, .56),
+        rgba(7, 19, 34, .38)
+      );
+      border-block: 1px solid rgba(132,184,229,.07);
+    }
+
+    .id-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      color: var(--id-cyan);
+      font-size: .78rem;
+      font-weight: 800;
+      letter-spacing: .15em;
+      text-transform: uppercase;
+    }
+
+    .id-eyebrow:before {
+      content: "";
+      width: 25px;
+      height: 1px;
+      background: var(--id-cyan);
+    }
+
+    .id-heading {
+      font: 700 clamp(2rem, 4vw, 3rem)/1.15 "Space Grotesk", sans-serif;
+      letter-spacing: -.04em;
+      margin: 13px 0 15px;
+    }
+
+    .id-lead {
+      color: var(--id-muted);
+      max-width: 720px;
+      margin: 0;
+    }
+
+    .id-gradient {
+      background: linear-gradient(
+        100deg,
+        #fff 5%,
+        #8bdcff 52%,
+        #2e9aff 100%
+      );
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .id-btn {
+      display: inline-flex;
+      justify-content: center;
+      align-items: center;
+      gap: 10px;
+      padding: 12px 19px;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: .92rem;
+      transition: .2s ease;
+      border: 1px solid transparent;
+    }
+
+    .id-btn.primary {
+      color: #03101f;
+      background: linear-gradient(110deg, #36d7ed, #4a9dff);
+      box-shadow: 0 10px 30px rgba(39,139,255,.18);
+    }
+
+    .id-btn.primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 14px 35px rgba(39,139,255,.3);
+    }
+
+    .id-btn.ghost {
+      border-color: rgba(145,195,239,.27);
+      color: #e6f4ff;
+      background: rgba(11,31,54,.5);
+    }
+
+    .id-btn.ghost:hover {
+      border-color: var(--id-cyan);
+      background: rgba(39,139,255,.1);
+    }
+
+    /* NAVIGATION */
+
+    .id-nav-wrap {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(4,12,24,.84);
+      backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--id-line);
+    }
+
+    .id-nav {
+      min-height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .id-brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 190px;
+    }
+
+    .id-brand img {
+      width: 48px;
+      height: 48px;
+      object-fit: contain;
+    }
+
+    .id-brand strong {
+      display: block;
+      font: 700 1.06rem "Space Grotesk", sans-serif;
+      letter-spacing: .02em;
+    }
+
+    .id-brand small {
+      color: var(--id-muted);
+      display: block;
+      font-size: .67rem;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+    }
+
+    .id-nav-links {
+      display: flex;
+      align-items: center;
+      gap: 25px;
+    }
+
+    .id-nav-links a {
+      color: #bdcde0;
+      font-size: .84rem;
+      font-weight: 600;
+      transition: color .2s;
+    }
+
+    .id-nav-links a:hover {
+      color: var(--id-cyan);
+    }
+
+    .id-menu-btn {
+      display: none;
+      border: 1px solid var(--id-line);
+      color: white;
+      background: #0b1b30;
+      border-radius: 9px;
+      padding: 8px 11px;
+      cursor: pointer;
+    }
+
+    /* HERO */
+
+    .id-hero {
+      padding: 72px 0 82px;
+      min-height: 600px;
+      display: flex;
+      align-items: center;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .id-hero:before {
+      content: "";
+      position: absolute;
+      width: 520px;
+      height: 520px;
+      border: 1px solid rgba(45,164,255,.09);
+      border-radius: 50%;
+      right: -190px;
+      top: 15px;
+      box-shadow:
+        0 0 0 50px rgba(45,164,255,.025),
+        0 0 0 100px rgba(45,164,255,.018);
+      pointer-events: none;
+    }
+
+    .id-hero-grid {
+      display: grid;
+      grid-template-columns: .92fr 1.08fr;
+      align-items: center;
+      gap: 48px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .id-hero-copy h1 {
+      font: 700 clamp(2.7rem, 5vw, 4.65rem)/1.04 "Space Grotesk", sans-serif;
+      letter-spacing: -.055em;
+      margin: 18px 0 22px;
+    }
+
+    .id-hero-copy p {
+      color: var(--id-muted);
+      max-width: 530px;
+      font-size: 1.02rem;
+    }
+
+    .id-hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 29px;
+    }
+
+    .id-hero-meta {
+      display: flex;
+      gap: 25px;
+      flex-wrap: wrap;
+      margin-top: 38px;
+    }
+
+    .id-hero-meta strong {
+      display: block;
+      font: 700 1.25rem "Space Grotesk", sans-serif;
+      color: #f5fbff;
+    }
+
+    .id-hero-meta span {
+      display: block;
+      color: #8fa8c1;
+      font-size: .75rem;
+    }
+
+    /* BANNER SLIDER */
+
+    .id-slider {
+      position: relative;
+      border-radius: 22px;
+      padding: 9px;
+      background: linear-gradient(
+        135deg,
+        rgba(68,177,255,.45),
+        rgba(31,74,120,.12) 50%,
+        rgba(37,211,235,.3)
+      );
+      box-shadow: 0 28px 80px rgba(0,0,0,.38);
+    }
+
+    .id-slider-inner {
+      position: relative;
+      overflow: hidden;
+      border-radius: 15px;
+      aspect-ratio: 16 / 9;
+      background: #0b1a2c;
+    }
+
+    .id-slide {
+      position: absolute;
+      inset: 0;
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity .7s ease, visibility .7s;
+    }
+
+    .id-slide.active {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    .id-slide img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .id-slide:after {
+      content: "";
+      position: absolute;
+      inset: 45% 0 0;
+      background: linear-gradient(transparent, rgba(2,9,18,.65));
+      pointer-events: none;
+    }
+
+    .id-slide-caption {
+      position: absolute;
+      left: 24px;
+      right: 24px;
+      bottom: 19px;
+      z-index: 2;
+      text-shadow: 0 2px 10px #000;
+    }
+
+    .id-slide-caption strong {
+      display: block;
+      font: 700 clamp(.95rem, 1.7vw, 1.35rem) "Space Grotesk", sans-serif;
+    }
+
+    .id-slide-caption span {
+      color: #d0e6f9;
+      font-size: .78rem;
+    }
+
+    .id-slider-controls {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 13px 7px 2px;
+    }
+
+    .id-slider-arrows {
+      display: flex;
+      gap: 8px;
+    }
+
+    .id-slider-arrows button {
+      width: 34px;
+      height: 34px;
+      border: 1px solid rgba(164,208,246,.3);
+      border-radius: 50%;
+      background: rgba(4,16,30,.8);
+      color: white;
+      cursor: pointer;
+    }
+
+    .id-slider-arrows button:hover {
+      border-color: var(--id-cyan);
+      color: var(--id-cyan);
+    }
+
+    .id-dots {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+    }
+
+    .id-dot {
+      width: 7px;
+      height: 7px;
+      border: 0;
+      border-radius: 9px;
+      padding: 0;
+      background: #526b83;
+      cursor: pointer;
+      transition: .25s;
+    }
+
+    .id-dot.active {
+      width: 23px;
+      background: var(--id-cyan);
+    }
+
+    .id-counter {
+      color: #b6cce0;
+      font-size: .75rem;
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* TRUST STRIP */
+
+    .id-trust-strip {
+      border-block: 1px solid var(--id-line);
+      background: rgba(9,24,42,.5);
+    }
+
+    .id-trust-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 22px;
+      padding: 20px 0;
+      color: #9db2c8;
+      font-size: .83rem;
+    }
+
+    .id-trust-inner strong {
+      color: #e7f5ff;
+      font-weight: 700;
+    }
+
+    /* ABOUT */
+
+    .id-two-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 55px;
+      align-items: center;
+    }
+
+    .id-about-panel {
+      padding: 30px;
+      border: 1px solid var(--id-line);
+      border-radius: var(--id-radius);
+      background: linear-gradient(
+        145deg,
+        rgba(17,44,72,.85),
+        rgba(7,21,38,.78)
+      );
+    }
+
+    .id-about-panel h3 {
+      font: 700 1.35rem "Space Grotesk", sans-serif;
+      margin: 0 0 9px;
+    }
+
+    .id-about-panel p {
+      color: var(--id-muted);
+      margin: 0 0 20px;
+    }
+
+    .id-stat-grid {
+      display: grid;
+      grid-template-columns: repeat(2,1fr);
+      gap: 12px;
+    }
+
+    .id-stat {
+      padding: 17px;
+      border: 1px solid var(--id-line);
+      border-radius: 13px;
+      background: rgba(3,13,25,.4);
+    }
+
+    .id-stat strong {
+      display: block;
+      color: var(--id-cyan);
+      font: 700 1.35rem "Space Grotesk", sans-serif;
+    }
+
+    .id-stat span {
+      color: var(--id-muted);
+      font-size: .77rem;
+    }
+
+    /* CARDS */
+
+    .id-cards {
+      display: grid;
+      grid-template-columns: repeat(3,1fr);
+      gap: 18px;
+      margin-top: 38px;
+    }
+
+    .id-card {
+      border: 1px solid var(--id-line);
+      border-radius: 17px;
+      padding: 25px;
+      background: linear-gradient(
+        145deg,
+        rgba(15,36,61,.86),
+        rgba(8,22,39,.76)
+      );
+      transition: transform .25s, border-color .25s;
+    }
+
+    .id-card:hover {
+      transform: translateY(-5px);
+      border-color: rgba(39,213,238,.45);
+    }
+
+    .id-icon {
+      width: 46px;
+      height: 46px;
+      display: grid;
+      place-items: center;
+      border-radius: 13px;
+      color: var(--id-cyan);
+      background: rgba(39,139,255,.13);
+      border: 1px solid rgba(39,139,255,.22);
+      font-size: 1.3rem;
+    }
+
+    .id-card h3 {
+      font: 700 1.12rem "Space Grotesk", sans-serif;
+      margin: 17px 0 8px;
+    }
+
+    .id-card p {
+      color: var(--id-muted);
+      font-size: .9rem;
+      margin: 0;
+    }
+
+    .id-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 18px;
+    }
+
+    .id-tag {
+      padding: 6px 10px;
+      border: 1px solid rgba(136,185,226,.18);
+      border-radius: 7px;
+      color: #bdd5eb;
+      background: rgba(4,15,28,.42);
+      font-size: .73rem;
+    }
+
+    /* PRODUCTS */
+
+    .id-product {
+      display: flex;
+      flex-direction: column;
+      min-height: 100%;
+    }
+
+    .id-product .id-product-status {
+      color: var(--id-cyan);
+      text-transform: uppercase;
+      letter-spacing: .12em;
+      font-size: .68rem;
+      font-weight: 800;
+    }
+
+    .id-product h3 {
+      font-size: 1.35rem;
+    }
+
+    .id-product .id-btn {
+      align-self: flex-start;
+      margin-top: 20px;
+    }
+
+    /* EXPERTISE */
+
+    .id-skill-grid {
+      display: grid;
+      grid-template-columns: repeat(3,1fr);
+      gap: 16px;
+      margin-top: 35px;
+    }
+
+    .id-skill {
+      padding: 21px;
+      border-left: 2px solid var(--id-blue);
+      background: rgba(13,31,53,.58);
+      border-radius: 0 12px 12px 0;
+    }
+
+    .id-skill h3 {
+      margin: 0 0 8px;
+      font: 700 1rem "Space Grotesk", sans-serif;
+    }
+
+    .id-skill p {
+      margin: 0;
+      color: var(--id-muted);
+      font-size: .84rem;
+    }
+
+    /* EXPERIENCE */
+
+    .id-timeline {
+      margin-top: 35px;
+      border-left: 1px solid rgba(74,160,225,.35);
+      padding-left: 25px;
+      display: grid;
+      gap: 20px;
+    }
+
+    .id-timeline-item {
+      position: relative;
+      padding: 2px 0 5px;
+    }
+
+    .id-timeline-item:before {
+      content: "";
+      position: absolute;
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: var(--id-cyan);
+      box-shadow: 0 0 0 5px rgba(39,213,238,.12);
+      left: -30px;
+      top: 9px;
+    }
+
+    .id-timeline-item h3 {
+      font: 700 1rem "Space Grotesk", sans-serif;
+      margin: 0 0 4px;
+    }
+
+    .id-timeline-item .id-date {
+      color: var(--id-cyan);
+      font-size: .76rem;
+      font-weight: 700;
+    }
+
+    .id-timeline-item p {
+      margin: 5px 0 0;
+      color: var(--id-muted);
+      font-size: .86rem;
+    }
+
+    .id-project-list {
+      display: grid;
+      grid-template-columns: repeat(2,1fr);
+      gap: 13px;
+      margin-top: 32px;
+    }
+
+    .id-project {
+      padding: 18px 20px;
+      border: 1px solid var(--id-line);
+      border-radius: 12px;
+      background: rgba(12,29,50,.58);
+    }
+
+    .id-project h3 {
+      font-size: .93rem;
+      margin: 0 0 5px;
+    }
+
+    .id-project p {
+      color: var(--id-muted);
+      font-size: .8rem;
+      margin: 0;
+    }
+
+    /* CERTIFICATIONS */
+
+    .id-cert-list {
+      display: grid;
+      grid-template-columns: repeat(2,1fr);
+      gap: 12px;
+      margin-top: 30px;
+    }
+
+    .id-cert {
+      display: flex;
+      gap: 13px;
+      padding: 16px;
+      border: 1px solid var(--id-line);
+      border-radius: 12px;
+      background: rgba(12,29,50,.58);
+    }
+
+    .id-cert-mark {
+      color: var(--id-cyan);
+      font-size: 1.15rem;
+    }
+
+    .id-cert strong {
+      display: block;
+      font-size: .86rem;
+    }
+
+    .id-cert span {
+      display: block;
+      color: var(--id-muted);
+      font-size: .75rem;
+    }
+
+    /* CONTACT */
+
+    .id-contact-panel {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 25px;
+      align-items: center;
+      padding: 36px;
+      border-radius: 22px;
+      border: 1px solid rgba(60,159,238,.3);
+      background:
+        radial-gradient(circle at 90% 10%, rgba(39,139,255,.2), transparent 22rem),
+        linear-gradient(130deg, #102d4b, #09192c);
+    }
+
+    .id-contact-panel h2 {
+      margin: 0 0 9px;
+      font: 700 clamp(1.6rem,3vw,2.25rem) "Space Grotesk",sans-serif;
+    }
+
+    .id-contact-panel p {
+      color: var(--id-muted);
+      margin: 0;
+    }
+
+    .id-contact-location {
+      margin-top: 17px;
+      color: #d6e8f8;
+      font-size: .86rem;
+    }
+
+    /* FOOTER */
+
+    .id-footer {
+      border-top: 1px solid var(--id-line);
+      padding: 27px 0;
+      color: #8fa5bc;
+      font-size: .78rem;
+    }
+
+    .id-footer-inner {
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    /* TABLET */
+
+    @media (max-width: 900px) {
+      .id-nav-links {
+        gap: 15px;
+      }
+
+      .id-nav-links a {
+        font-size: .77rem;
+      }
+
+      .id-hero-grid {
+        gap: 28px;
+        grid-template-columns: .9fr 1.1fr;
+      }
+
+      .id-cards {
+        grid-template-columns: repeat(2,1fr);
+      }
+
+      .id-skill-grid {
+        grid-template-columns: repeat(2,1fr);
+      }
+    }
+
+    /* MOBILE */
+
+    @media (max-width: 700px) {
+      .id-container {
+        width: min(100% - 32px, var(--id-max));
+      }
+
+      .id-section {
+        padding: 22px 0;
+      }
+
+      html {
+        scroll-padding-top: 68px;
+      }
+
+      .id-nav {
+        min-height: 68px;
+      }
+
+      .id-menu-btn {
+        display: inline-flex;
+      }
+
+      .id-nav-links {
+        display: none;
+        position: absolute;
+        top: 68px;
+        left: 0;
+        right: 0;
+        padding: 15px 22px 20px;
+        background: rgba(4,12,24,.98);
+        border-bottom: 1px solid var(--id-line);
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+      }
+
+      .id-nav-links.open {
+        display: flex;
+      }
+
+      .id-nav-links a {
+        padding: 11px 0;
+        font-size: .9rem;
+        border-bottom: 1px solid rgba(132,184,229,.08);
+      }
+
+      .id-nav .id-nav-cta {
+        display: none;
+      }
+
+      .id-hero {
+        min-height: auto;
+        padding: 58px 0 55px;
+      }
+
+      .id-hero-grid {
+        grid-template-columns: 1fr;
+        gap: 33px;
+      }
+
+      .id-hero-copy h1 {
+        font-size: clamp(2.55rem, 12vw, 3.8rem);
+      }
+
+      .id-hero-copy p {
+        font-size: .95rem;
+      }
+
+      .id-hero-meta {
+        margin-top: 28px;
+        gap: 18px;
+      }
+
+      .id-slider {
+        order: 2;
+      }
+
+      .id-two-col {
+        grid-template-columns: 1fr;
+        gap: 28px;
+      }
+
+      .id-cards,
+      .id-skill-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .id-project-list,
+      .id-cert-list {
+        grid-template-columns: 1fr;
+      }
+
+      .id-contact-panel {
+        grid-template-columns: 1fr;
+        padding: 26px;
+      }
+
+      .id-trust-inner {
+        justify-content: center;
+        flex-wrap: wrap;
+        text-align: center;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      *,
+      *:before,
+      *:after {
+        transition-duration: .01ms !important;
+        animation-duration: .01ms !important;
+      }
+    }
+
+    /* Hero banner as a full-width background behind the copy */
+    .id-hero {
+      min-height: calc(100svh - 76px);
+      padding-top: 12px;
+      padding-bottom: 18px;
+      background: #050d1b;
+    }
+
+    .id-hero-grid {
+      position: static;
+      min-height: 0;
+      grid-template-columns: 1fr;
+      gap: 0;
+      align-items: center;
+    }
+
+    .id-brand {
+      min-width: 220px;
+      display: block;
+    }
+
+    .id-brand img {
+      display: block;
+      width: 220px;
+      height: auto;
+      object-fit: contain;
+    }
+
+    .id-brand span {
+      display: none;
+    }
+
+    .id-hero-copy {
+      position: relative;
+      z-index: 2;
+      max-width: 650px;
+      padding: 8px 0;
+      text-shadow: 0 2px 18px rgba(0, 8, 20, .55);
+    }
+
+    .id-hero-copy h1 {
+      font-size: clamp(2.6rem, 4.4vw, 3.9rem);
+      margin: 12px 0 14px;
+    }
+
+    .id-hero-actions {
+      margin-top: 20px;
+    }
+
+    .id-hero-meta {
+      margin-top: 22px;
+      gap: 18px;
+    }
+
+    .id-hero-copy p {
+      color: #d0deef;
+    }
+
+    .id-slider {
+      position: absolute;
+      z-index: 0;
+      inset: 0;
+      width: 100vw;
+      height: 100%;
+      padding: 0;
+      transform: none;
+      border-radius: 0;
+      background: none;
+      box-shadow: none;
+    }
+
+    .id-slider-inner {
+      height: 100%;
+      aspect-ratio: auto;
+      border-radius: 0;
+      background: #050d1b;
+    }
+
+    .id-slide img {
+      transform: none;
+      object-position: center;
+    }
+
+    .id-slide:after {
+      inset: 0;
+      background: linear-gradient(90deg, #050d1b 3%, rgba(5,13,27,.92) 24%, rgba(5,13,27,.68) 44%, rgba(5,13,27,.28) 70%, rgba(5,13,27,.1) 100%),
+                  linear-gradient(0deg, rgba(5,13,27,.32), transparent 52%);
+    }
+
+    .id-slide-caption {
+      display: none;
+    }
+
+    .id-slider-controls {
+      position: absolute;
+      z-index: 3;
+      right: max(24px, calc((100vw - var(--id-max)) / 2));
+      bottom: 72px;
+      width: 150px;
+      padding: 0;
+      justify-content: flex-end;
+    }
+
+    .id-slider-controls .id-dots,
+    .id-slider-controls .id-counter {
+      display: none;
+    }
+
+    .id-trust-strip {
+      position: absolute;
+      z-index: 4;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      width: 100%;
+      border-top: 1px solid rgba(132,184,229,.18);
+      background: rgba(5,13,27,.42);
+      backdrop-filter: blur(8px);
+    }
+
+    .id-trust-inner {
+      gap: 16px;
+      padding: 10px 0;
+      font-size: .72rem;
+    }
+
+    @media (max-width: 700px) {
+      .id-hero {
+        display: block;
+        min-height: calc(100svh - 68px);
+        padding: 10px 0 18px;
+      }
+
+      .id-hero-grid {
+        min-height: 0;
+        align-content: center;
+      }
+
+      .id-brand {
+        min-width: 0;
+      }
+
+      .id-brand img {
+        width: 185px;
+      }
+
+      .id-hero-copy {
+        max-width: none;
+        padding: 8px 0;
+      }
+
+      .id-hero-copy h1 {
+        font-size: clamp(2.4rem, 10vw, 3.2rem);
+        margin: 12px 0 14px;
+      }
+
+      .id-hero-meta {
+        margin-top: 20px;
+        gap: 12px;
+      }
+
+      .id-slide:after {
+        background: linear-gradient(180deg, rgba(5,13,27,.82), rgba(5,13,27,.65) 58%, rgba(5,13,27,.28) 100%);
+      }
+
+      .id-slider-controls {
+        right: 16px;
+        bottom: 86px;
+      }
+
+      .id-trust-strip {
+        position: relative;
+        left: auto;
+        right: auto;
+        bottom: auto;
+        width: 100%;
+        margin-top: 12px;
+      }
+
+      .id-trust-inner {
+        gap: 8px 14px;
+        padding: 12px 0;
+        font-size: .68rem;
+      }
+    }
+  </style>
+  
+<script async src="https://www.googletagmanager.com/gtm.js?id=G-95HM7VEGLQ"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+
+</head>
+
+<body>
+
+  <!-- NAVIGATION -->
+  <header class="id-nav-wrap">
+    <nav class="id-nav id-container" aria-label="Navigasi utama">
+
+      <a class="brand" href="https://www.idnet.my.id/" aria-label="IDNET.MY.ID beranda">
+      <img src="assets/idnet-logo.webp" alt="IDNET.MY.ID — Connecting The World">
+      </a>
+
+      <button class="id-menu-btn" id="idMenuBtn" aria-label="Buka menu" aria-expanded="false">
+        ☰
+      </button>
+
+      <div class="id-nav-links" id="idNavLinks">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#products">Products</a>
+        <a href="#expertise">Expertise</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <a class="id-btn ghost id-nav-cta" href="#contact">
+        Let’s Connect <span>↗</span>
+      </a>
+
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="id-hero" id="home">
+      <div class="id-container id-hero-grid">
+
+        <div class="id-hero-copy">
+
+          <span class="id-eyebrow">
+            Technology &amp; IT Infrastructure Solutions
+          </span>
+
+          <h1>
+            Connecting Ideas.<br>
+            <span class="id-gradient">Building Networks.</span>
+          </h1>
+
+          <p>
+            IDNET.MY.ID menghadirkan solusi teknologi yang menghubungkan
+            infrastruktur jaringan, pengembangan perangkat lunak, dan
+            operasional IT untuk mendukung kebutuhan bisnis maupun institusi.
+          </p>
+
+          <div class="id-hero-actions">
+            <a class="id-btn primary" href="#services">
+              Explore Our Services <span>→</span>
+            </a>
+
+            <a class="id-btn ghost" href="#products">
+              Discover Products
+            </a>
+          </div>
+
+          <div class="id-hero-meta">
+            <div>
+              <strong>15+ Years</strong>
+              <span>Combined professional experience</span>
+            </div>
+
+            <div>
+              <strong>CCNA</strong>
+              <span>Cisco Certified Network Associate</span>
+            </div>
+
+            <div>
+              <strong>End-to-End</strong>
+              <span>Network, systems &amp; infrastructure</span>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- HERO SLIDER -->
+        <div class="id-slider" aria-label="Banner IDNET.MY.ID">
+
+          <div class="id-slider-inner" id="idSlider">
+
+            <article class="id-slide active">
+              <img
+                src="assets/banners/banner-1.jpg"
+                alt="Solusi jaringan dan konektivitas IDNET"
+                fetchpriority="high"
+              >
+
+              <div class="id-slide-caption">
+                <strong>Network &amp; Connectivity</strong>
+                <span>Reliable infrastructure for connected operations</span>
+              </div>
+            </article>
+
+            <article class="id-slide">
+              <img
+                src="assets/banners/banner-2.jpg"
+                alt="Pengembangan sistem dan solusi digital IDNET"
+                loading="lazy"
+              >
+
+              <div class="id-slide-caption">
+                <strong>Software &amp; System Development</strong>
+                <span>Digital tools designed around operational needs</span>
+              </div>
+            </article>
+
+            <article class="id-slide">
+              <img
+                src="assets/banners/banner-3.jpg"
+                alt="Infrastruktur IT dan network operations IDNET"
+                loading="lazy"
+              >
+
+              <div class="id-slide-caption">
+                <strong>IT Infrastructure &amp; Operations</strong>
+                <span>Monitoring, maintenance and technical support</span>
+              </div>
+            </article>
+
+          </div>
+
+          <div class="id-slider-controls">
+
+            <div class="id-slider-arrows">
+              <button type="button" id="idPrev" aria-label="Banner sebelumnya">←</button>
+              <button type="button" id="idNext" aria-label="Banner berikutnya">→</button>
+            </div>
+
+            <div class="id-dots" id="idDots" aria-label="Pilih banner">
+              <button class="id-dot active" type="button" aria-label="Banner 1"></button>
+              <button class="id-dot" type="button" aria-label="Banner 2"></button>
+              <button class="id-dot" type="button" aria-label="Banner 3"></button>
+            </div>
+
+            <span class="id-counter" id="idCounter">01 / 03</span>
+
+          </div>
+        </div>
+
+      </div>
+    <div class="id-trust-strip">
+      <div class="id-container id-trust-inner">
+        <span><strong>Network Engineering</strong> · Routing, Switching &amp; Security</span>
+        <span><strong>System Development</strong> · Web Applications &amp; Automation</span>
+        <span><strong>IT Operations</strong> · Monitoring &amp; Maintenance</span>
+      </div>
+    </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="id-section" id="about">
+      <div class="id-container id-two-col">
+
+        <div>
+          <span class="id-eyebrow">About IDNET.MY.ID</span>
+
+          <h2 class="id-heading">
+            Technology that connects
+            <span class="id-gradient">people and possibilities.</span>
+          </h2>
+
+          <p class="id-lead">
+            IDNET.MY.ID berfokus pada solusi teknologi informasi dan
+            infrastruktur IT. Dengan pengalaman lintas bidang jaringan,
+            pengembangan sistem, dan pengelolaan teknologi institusi,
+            kami memahami bahwa solusi yang baik harus stabil, aman,
+            mudah dikelola, dan sesuai kebutuhan operasional.
+          </p>
+
+          <p class="id-lead" style="margin-top:15px">
+            Pendekatan kami menggabungkan perencanaan teknis, implementasi,
+            dokumentasi, serta pemeliharaan agar teknologi dapat memberikan
+            manfaat jangka panjang.
+          </p>
+        </div>
+
+        <div class="id-about-panel">
+
+          <span class="id-eyebrow">Professional Profile</span>
+
+          <h3>IT Infrastructure &amp; Network Specialist</h3>
+
+
+          <p>
+            Profesional dengan pengalaman lebih dari 15 tahun di bidang
+            infrastruktur IT, network engineering, pengembangan sistem,
+            dan administrasi pendidikan tinggi. Pernah memimpin pengelolaan
+            ICT Center serta terlibat dalam proyek digitalisasi pemerintahan
+            dan institusi.
+          </p>
+
+          <div class="id-stat-grid">
+
+            <div class="id-stat">
+              <strong>15+ Tahun</strong>
+              <span>Pengalaman profesional gabungan</span>
+            </div>
+
+            <div class="id-stat">
+              <strong>CCNA 200-301</strong>
+              <span>Sertifikasi Cisco, 2025</span>
+            </div>
+
+            <div class="id-stat">
+              <strong>11+ Tahun</strong>
+              <span>Pengelolaan ICT Center, 2010–2021</span>
+            </div>
+
+            <div class="id-stat">
+              <strong>Public Sector</strong>
+              <span>Proyek pemerintah &amp; institusi</span>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    
+    </section>
+
+    <!-- SERVICES -->
+    <section class="id-section alt" id="services">
+      <div class="id-container">
+
+        <span class="id-eyebrow">What We Do</span>
+
+        <h2 class="id-heading">
+          Technology services for
+          <span class="id-gradient">real-world operations.</span>
+        </h2>
+
+        <p class="id-lead">
+          Layanan dirancang untuk membantu organisasi membangun,
+          mengembangkan, dan menjaga ekosistem teknologi informasinya.
+        </p>
+
+        <div class="id-cards">
+
+          <article class="id-card">
+            <div class="id-icon">⌘</div>
+            <h3>Network Engineering</h3>
+            <p>
+              Perancangan, implementasi, optimasi, dan troubleshooting
+              jaringan untuk kebutuhan rumah, bisnis, maupun institusi.
+            </p>
+            <div class="id-tags">
+              <span class="id-tag">MikroTik</span>
+              <span class="id-tag">Cisco</span>
+              <span class="id-tag">Routing &amp; Switching</span>
+              <span class="id-tag">VLAN</span>
+              <span class="id-tag">Hotspot / PPPoE</span>
+            </div>
+          </article>
+
+          <article class="id-card">
+            <div class="id-icon">▣</div>
+            <h3>Software &amp; System Development</h3>
+            <p>
+              Pengembangan aplikasi web dan sistem informasi yang
+              mendukung proses kerja, administrasi, dan kebutuhan bisnis.
+            </p>
+            <div class="id-tags">
+              <span class="id-tag">Web Applications</span>
+              <span class="id-tag">PHP</span>
+              <span class="id-tag">System Integration</span>
+              <span class="id-tag">Automation</span>
+            </div>
+          </article>
+
+          <article class="id-card">
+            <div class="id-icon">◉</div>
+            <h3>NOC &amp; IT Maintenance</h3>
+            <p>
+              Dukungan operasional untuk menjaga layanan IT tetap
+              terpantau, terpelihara, dan siap digunakan.
+            </p>
+            <div class="id-tags">
+              <span class="id-tag">Monitoring</span>
+              <span class="id-tag">Troubleshooting</span>
+              <span class="id-tag">Preventive Maintenance</span>
+              <span class="id-tag">Documentation</span>
+            </div>
+          </article>
+
+          <article class="id-card">
+            <div class="id-icon">▤</div>
+            <h3>Server &amp; Infrastructure</h3>
+            <p>
+              Implementasi layanan server dan infrastruktur pendukung
+              untuk deployment aplikasi serta layanan internal.
+            </p>
+            <div class="id-tags">
+              <span class="id-tag">Linux</span>
+              <span class="id-tag">Docker</span>
+              <span class="id-tag">Proxmox</span>
+              <span class="id-tag">Reverse Proxy</span>
+            </div>
+          </article>
+
+          <article class="id-card">
+            <div class="id-icon">⬡</div>
+            <h3>Network Security &amp; Connectivity</h3>
+            <p>
+              Pengelolaan konektivitas dan pengamanan jaringan melalui
+              segmentasi, firewall, VPN, serta manajemen DNS.
+            </p>
+            <div class="id-tags">
+              <span class="id-tag">Firewall</span>
+              <span class="id-tag">VPN</span>
+              <span class="id-tag">WireGuard</span>
+              <span class="id-tag">DNS</span>
+            </div>
+          </article>
+
+          <article class="id-card">
+            <div class="id-icon">↗</div>
+            <h3>Technical Consulting</h3>
+            <p>
+              Pendampingan teknis untuk perencanaan, evaluasi,
+              pengembangan, dan peningkatan infrastruktur maupun
+              sistem informasi.
+            </p>
+            <div class="id-tags">
+              <span class="id-tag">Assessment</span>
+              <span class="id-tag">Planning</span>
+              <span class="id-tag">Implementation</span>
+              <span class="id-tag">Knowledge Transfer</span>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- PRODUCTS -->
+    <section class="id-section" id="products">
+      <div class="id-container">
+
+        <span class="id-eyebrow">Our Products</span>
+
+        <h2 class="id-heading">
+          Tools built from
+          <span class="id-gradient">practical experience.</span>
+        </h2>
+
+        <p class="id-lead">
+          Produk dan inisiatif pengembangan IDNET berangkat dari
+          kebutuhan nyata pengelolaan jaringan dan layanan internet.
+        </p>
+
+        <div class="id-cards">
+
+          <article class="id-card id-product">
+
+            <span class="id-product-status">Active project</span>
+
+            <h3>Mikhmon IDNET.MY.ID</h3>
+
+            <p>
+              Pengembangan dan pemeliharaan distribusi Mikhmon untuk
+              membantu pengelolaan pengguna Hotspot MikroTik, voucher,
+              serta administrasi layanan berbasis RouterOS v7.
+            </p>
+
+            <div class="id-tags">
+              <span class="id-tag">MikroTik RouterOS v7</span>
+              <span class="id-tag">Hotspot Management</span>
+              <span class="id-tag">Docker</span>
+            </div>
+
+            <a
+              class="id-btn ghost"
+              href="https://github.com/idnetmyid/mikhmon3-ros7"
+              target="_blank"
+              rel="noopener"
+            >
+              View on Github <span>↗</span>
+            </a>
+
+          </article>
+
+          <article class="id-card id-product">
+
+            <span class="id-product-status">In development</span>
+
+            <h3>ROS Management (ROSM)</h3>
+
+            <p>
+              Inisiatif platform manajemen multi-MikroTik untuk membantu
+              ISP dan penyedia layanan mengelola Hotspot, PPPoE,
+              bandwidth, monitoring, dan pelanggan melalui satu sistem.
+            </p>
+
+            <div class="id-tags">
+              <span class="id-tag">Multi-Router</span>
+              <span class="id-tag">Hotspot &amp; PPPoE</span>
+              <span class="id-tag">SaaS Concept</span>
+            </div>
+
+            <span class="id-btn ghost" style="margin-top:20px;cursor:default">
+              Currently in development
+            </span>
+
+          </article>
+
+          <article class="id-card id-product">
+
+            <span class="id-product-status">Internet service</span>
+
+            <h3>IDNET Internet &amp; Connectivity</h3>
+
+            <p>
+              Pilih layanan WiFi / Hotspot, Fiber Optic (FO), atau internet
+              B2B dengan fasilitas WiFi voucher untuk dijual kembali.
+            </p>
+
+            <div class="id-tags">
+              <span class="id-tag">WiFi Hotspot</span>
+              <span class="id-tag">Fiber Optic</span>
+              <span class="id-tag">B2B Voucher</span>
+            </div>
+
+            <a class="id-btn ghost" href="layanan-internet.html">
+              Lihat layanan internet <span>↗</span>
+            </a>
+
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERTISE -->
+    <section class="id-section alt" id="expertise">
+      <div class="id-container">
+
+        <span class="id-eyebrow">Technical Expertise</span>
+
+        <h2 class="id-heading">
+          A practical foundation across
+          <span class="id-gradient">the IT stack.</span>
+        </h2>
+
+        <p class="id-lead">
+          Kompetensi dibangun melalui pengalaman implementasi,
+          pengelolaan operasional, pelatihan profesional,
+          dan pengembangan proyek.
+        </p>
+
+        <div class="id-skill-grid">
+
+          <div class="id-skill">
+            <h3>Network Engineering</h3>
+            <p>
+              MikroTik, Cisco, RouterOS, routing, switching,
+              VLAN, Hotspot, PPPoE, dan QoS.
+            </p>
+          </div>
+
+          <div class="id-skill">
+            <h3>Security &amp; Connectivity</h3>
+            <p>
+              Firewall, VPN, WireGuard, ZeroTier, DNS management,
+              dan dasar ethical hacking.
+            </p>
+          </div>
+
+          <div class="id-skill">
+            <h3>Server &amp; Infrastructure</h3>
+            <p>
+              Linux server, Docker, Proxmox, Cloudflare Tunnel,
+              reverse proxy, dan AdGuard Home.
+            </p>
+          </div>
+
+          <div class="id-skill">
+            <h3>Software &amp; Automation</h3>
+            <p>
+              Web application, PHP, integrasi sistem,
+              deployment aplikasi, dan version control dengan Git.
+            </p>
+          </div>
+
+          <div class="id-skill">
+            <h3>Network Operations</h3>
+            <p>
+              Monitoring, troubleshooting, system maintenance,
+              dokumentasi, dan pengelolaan infrastruktur.
+            </p>
+          </div>
+
+          <div class="id-skill">
+            <h3>Institutional Systems</h3>
+            <p>
+              Sistem informasi akademik, portal institusi,
+              POS implementation, dan pengelolaan proses administrasi.
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- PORTFOLIO -->
+    <section class="id-section" id="portfolio">
+      <div class="id-container">
+
+        <span class="id-eyebrow">Selected Projects</span>
+
+        <h2 class="id-heading">
+          Selected
+          <span class="id-gradient">Projects & Experience.</span>
+        </h2>
+
+        <div class="id-two-col" style="margin-top:28px;align-items:start;grid-template-columns:1fr">
+
+          <div>
+
+            <h3 style="font:700 1.25rem 'Space Grotesk';margin:0">
+              Selected Projects
+            </h3>
+
+            <div class="id-project-list">
+
+              <article class="id-project">
+                <h3>Online RKPD Development</h3>
+                <p>
+                  Team Leader · Bappeda Kota Tasikmalaya · Oct 2016
+                </p>
+              </article>
+
+              <article class="id-project">
+                <h3>JDIH Information System</h3>
+                <p>
+                  Development Team · Pemerintah Kabupaten Tasikmalaya · Sep 2016
+                </p>
+              </article>
+
+              <article class="id-project">
+                <h3>Official Council Portal</h3>
+                <p>
+                  Team Leader · DPRD Kabupaten Tasikmalaya · Nov 2015
+                </p>
+              </article>
+
+              <article class="id-project">
+                <h3>Integrated Structured Information System</h3>
+                <p>
+                  Development Team · Bappeda Kota Tasikmalaya · Nov 2015
+                </p>
+              </article>
+
+              <article class="id-project">
+                <h3>Municipal Web Portals</h3>
+                <p>
+                  Team Leader · Dinas Bina Marga &amp; UPTB Data Pembangunan · Jan 2015
+                </p>
+              </article>
+
+              <article class="id-project">
+                <h3>Poverty Management SIM</h3>
+                <p>
+                  Team Leader · UPCPK Kabupaten Tasikmalaya · Nov 2014
+                </p>
+              </article>
+
+              <article class="id-project">
+                <h3>Network &amp; System Maintenance</h3>
+                <p>
+                  Expert Consultant · Bappeda Kota Tasikmalaya · Jan 2014–Dec 2016
+                </p>
+              </article>
+
+              <article class="id-project">
+                <h3>POS Enterprise System</h3>
+                <p>
+                  Team Leader · CV Jakarta Jaya · Jan 2014
+                </p>
+              </article>
+
+              <article class="id-project">
+                <h3>Web Portals &amp; Systems</h3>
+                <p>
+                  Project Leader / Developer · Bappeda &amp; TKPK
+                  Kota Tasikmalaya · Nov 2012–Jan 2013
+                </p>
+              </article>
+
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- APPROACH -->
+    <section class="id-section alt" id="approach">
+      <div class="id-container">
+
+        <span class="id-eyebrow">Our Approach</span>
+
+        <h2 class="id-heading">
+          From understanding needs to
+          <span class="id-gradient">reliable implementation.</span>
+        </h2>
+
+        <div class="id-cards">
+
+          <article class="id-card">
+            <div class="id-icon">01</div>
+            <h3>Understand</h3>
+            <p>
+              Memahami kebutuhan, kondisi infrastruktur,
+              tantangan operasional, dan tujuan yang ingin dicapai.
+            </p>
+          </article>
+
+          <article class="id-card">
+            <div class="id-icon">02</div>
+            <h3>Design &amp; Build</h3>
+            <p>
+              Menyusun solusi yang terukur, mengutamakan kesesuaian
+              kebutuhan, keamanan, dan kemudahan pengelolaan.
+            </p>
+          </article>
+
+          <article class="id-card">
+            <div class="id-icon">03</div>
+            <h3>Maintain &amp; Improve</h3>
+            <p>
+              Melakukan pengujian, dokumentasi, pemeliharaan,
+              dan peningkatan berkelanjutan sesuai kebutuhan.
+            </p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="id-section" id="contact">
+      <div class="id-container">
+
+        <div class="id-contact-panel">
+
+          <div>
+            <span class="id-eyebrow">Let’s Work Together</span>
+
+            <h2>Have a technology challenge?</h2>
+
+            <p>
+              Mari diskusikan kebutuhan jaringan, pengembangan sistem,
+              atau infrastruktur IT untuk bisnis dan institusi Anda.
+            </p>
+
+            <div class="id-contact-location">
+              📍 Tasikmalaya, West Java, Indonesia ·
+              Serving businesses and institutions
+            </div>
+          </div>
+
+          <a class="id-btn primary" href="/cdn-cgi/l/email-protection#1d7473796f7c5d707c647c6e7c6f747f7c766974337c7e337479">
+            Contact IDNET <span>↗</span>
+          </a>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="id-footer">
+    <div class="id-container id-footer-inner">
+
+      <span>
+        © <span id="idYear"></span> IDNET.MY.ID. All rights reserved.
+      </span>
+
+      <span>
+        Technology &amp; IT Infrastructure Solutions · Connecting The World
+      </span>
+
+    </div>
+  </footer>
+
+  <!-- SLIDER & NAVIGATION JAVASCRIPT -->
+  <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+    // Hero slider
+    (() => {
+      const slides = Array.from(
+        document.querySelectorAll('.id-slide')
+      );
+
+      const dots = Array.from(
+        document.querySelectorAll('.id-dot')
+      );
+
+      const counter = document.getElementById('idCounter');
+      const prev = document.getElementById('idPrev');
+      const next = document.getElementById('idNext');
+      const slider = document.getElementById('idSlider');
+
+      if (!slides.length) return;
+
+      let current = 0;
+      let timer;
+
+      const show = (index) => {
+        current = (index + slides.length) % slides.length;
+
+        slides.forEach((slide, i) => {
+          slide.classList.toggle('active', i === current);
+
+          slide.setAttribute(
+            'aria-hidden',
+            i === current ? 'false' : 'true'
+          );
+        });
+
+        dots.forEach((dot, i) => {
+          dot.classList.toggle('active', i === current);
+
+          dot.setAttribute(
+            'aria-pressed',
+            i === current ? 'true' : 'false'
+          );
+        });
+
+        if (counter) {
+          counter.textContent =
+            `${String(current + 1).padStart(2, '0')} / ${String(slides.length).padStart(2, '0')}`;
+        }
+      };
+
+      const restart = () => {
+        window.clearInterval(timer);
+
+        timer = window.setInterval(
+          () => show(current + 1),
+          5500
+        );
+      };
+
+      prev?.addEventListener('click', () => {
+        show(current - 1);
+        restart();
+      });
+
+      next?.addEventListener('click', () => {
+        show(current + 1);
+        restart();
+      });
+
+      dots.forEach((dot, i) => {
+        dot.addEventListener('click', () => {
+          show(i);
+          restart();
+        });
+      });
+
+      slider?.addEventListener('mouseenter', () => {
+        window.clearInterval(timer);
+      });
+
+      slider?.addEventListener('mouseleave', restart);
+
+      // Touch swipe support
+      let startX = 0;
+
+      slider?.addEventListener('touchstart', e => {
+        startX = e.changedTouches[0].clientX;
+      }, { passive: true });
+
+      slider?.addEventListener('touchend', e => {
+        const delta =
+          e.changedTouches[0].clientX - startX;
+
+        if (Math.abs(delta) > 45) {
+          show(current + (delta < 0 ? 1 : -1));
+          restart();
+        }
+      }, { passive: true });
+
+      show(0);
+      restart();
+    })();
+
+    // Mobile navigation
+    (() => {
+      const btn = document.getElementById('idMenuBtn');
+      const links = document.getElementById('idNavLinks');
+
+      btn?.addEventListener('click', () => {
+        const open = links.classList.toggle('open');
+
+        btn.setAttribute(
+          'aria-expanded',
+          String(open)
+        );
+
+        btn.textContent = open ? '✕' : '☰';
+      });
+
+      links?.querySelectorAll('a').forEach(link => {
+        link.addEventListener('click', () => {
+          links.classList.remove('open');
+
+          btn?.setAttribute(
+            'aria-expanded',
+            'false'
+          );
+
+          if (btn) btn.textContent = '☰';
+        });
+      });
+    })();
+
+    // Dynamic copyright year
+    document.getElementById('idYear').textContent =
+      new Date().getFullYear();
+  </script>
+
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"a525e6bdbe964101b0c3cb15c0e6340d","r":1,"spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>
