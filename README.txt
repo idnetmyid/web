@@ -1,32 +1,44 @@
-IDNET.MY.ID Landing Page
-========================
+IDNET.MY.ID — WEBSITE
+======================
 
-Isi:
-- index.html       Halaman utama
-- style.css        Tampilan responsif dan tema warna
-- script.js        Navigasi mobile dan tahun otomatis
-- assets/          Logo dan favicon yang diberikan
+Repository: https://github.com/idnetmyid/web
+Production branch: main
+Public website: https://www.idnet.my.id/
 
-Cara melihat:
-1. Ekstrak ZIP.
-2. Buka folder idnet-landing-page.
-3. Klik dua kali index.html atau jalankan server web lokal.
+STRUKTUR
+--------
+- index.html             Halaman utama dan metadata SEO.
+- layanan-internet.html  Halaman layanan internet dan informasi paket.
+- style.css              Stylesheet bersama; aturan homepage berada setelah
+                         aturan lama agar urutan cascade/tampilan tetap terjaga.
+- script.js              Interaksi homepage (carousel, navigasi mobile) dan
+                         tahun copyright untuk kedua halaman.
+- robots.txt             Aturan crawling mesin pencari.
+- sitemap.xml            Daftar URL publik yang ditujukan untuk indeks.
+- assets/                Logo, favicon, gambar Open Graph, dan banner.
 
-Catatan sebelum publikasi:
-- Lengkapi alamat email/WhatsApp resmi pada bagian Contact. Tombol saat ini belum diarahkan ke alamat kontak karena detail kontak belum diberikan.
-- Tinjau kembali deskripsi layanan, status produk, dan kompetensi.
-- Tambahkan foto proyek, dokumentasi, alamat perusahaan, legalitas, dan tautan media sosial bila tersedia.
-- Website ini berupa front-end statis; belum memiliki CMS atau backend formulir.
+PEMELIHARAAN
+------------
+1. Pertahankan URL canonical menggunakan https://www.idnet.my.id/.
+2. Setelah menambah/menghapus halaman publik, perbarui sitemap.xml.
+3. Periksa tautan, gambar, harga, dan tampilan desktop/mobile sebelum publikasi.
+4. Jangan mengubah harga atau fasilitas layanan tanpa konfirmasi pemilik.
+5. Website ini merupakan front-end statis; belum menggunakan CMS atau backend
+   formulir. Informasi kontak dan ketersediaan layanan harus diverifikasi.
+6. Jangan menghapus file aset yang masih direferensikan oleh HTML/CSS.
 
+BANNER
+------
+Banner layanan berada di assets/banners/:
+- banner-1.jpg — WiFi / Hotspot
+- banner-2.jpg — Fiber Optic
+- banner-3.jpg — Paket usaha / B2B
 
-BANNER SLIDER (3 SLOT, RASIO 16:9)
----------------------------------
-Banner pertama sudah dipasang: assets/banners/banner-1.webp (2048 x 1152).
+Gunakan rasio 16:9 untuk menjaga konsistensi tampilan. Homepage carousel
+menggunakan slide yang tersedia di index.html dan dikendalikan oleh script.js.
 
-Untuk melengkapi dua slot berikutnya, simpan gambar yang akan Anda upload dengan nama:
-- assets/banners/banner-2.webp
-- assets/banners/banner-3.webp
-
-Gunakan ukuran 2048 x 1152 atau rasio 16:9 agar tampil proporsional.
-Slider berpindah otomatis setiap 5,5 detik dan memiliki tombol navigasi serta indikator.
-Saat ini slot 2 dan 3 menampilkan placeholder sampai gambar aslinya tersedia.
+JAVASCRIPT
+----------
+script.js dimuat dengan atribut defer pada halaman utama. Kode memeriksa
+keberadaan elemen sebelum memasang event listener sehingga halaman tidak
+menghasilkan error ketika suatu komponen tidak tersedia.
