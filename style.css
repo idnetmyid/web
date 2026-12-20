@@ -186,12 +186,19 @@
     /* NAVIGATION */
 
     .id-nav-wrap {
-      position: sticky;
+      position: fixed;
       top: 0;
-      z-index: 100;
-      background: rgba(4,12,24,.84);
+      left: 0;
+      right: 0;
+      z-index: 1000;
+      background: rgba(4,12,24,.94);
       backdrop-filter: blur(16px);
       border-bottom: 1px solid var(--id-line);
+    }
+
+    /* Keep the page content in its original position below the fixed menu. */
+    main {
+      padding-top: 76px;
     }
 
     .id-nav {
