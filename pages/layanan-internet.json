@@ -1,10 +1,22 @@
 {
   "heroSlides": [
     {
-      "image": "assets/home/banner-1.jpg",
-      "alt": "Layanan internet WiFi Hotspot, Fiber Optic, dan B2B IDNET",
-      "title": "IDNET Internet & Connectivity",
-      "description": "WiFi Hotspot · Fiber Optic · B2B Voucher"
+      "image": "assets/home/home-1.jpg",
+      "alt": "Layanan WiFi Hotspot IDNET",
+      "title": "WiFi Hotspot",
+      "description": "Akses internet praktis untuk aktivitas harian"
+    },
+    {
+      "image": "assets/home/home-2.jpg",
+      "alt": "Layanan Fiber Optic IDNET",
+      "title": "Fiber Optic",
+      "description": "Koneksi internet untuk rumah dan kebutuhan usaha"
+    },
+    {
+      "image": "assets/home/home-3.jpg",
+      "alt": "Kemitraan voucher internet IDNET",
+      "title": "Internet B2B",
+      "description": "Peluang kemitraan layanan internet dan voucher"
     }
   ]
 }
