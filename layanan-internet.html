@@ -89,6 +89,29 @@
     @media(max-width:800px){.nav-links{gap:14px;font-size:.76rem}.service-grid{grid-template-columns:1fr 1fr}.coverage-layout{grid-template-columns:1fr}}
     @media(max-width:600px){html{scroll-padding-top:104px}.container{width:min(100% - 32px,var(--max))}.nav{min-height:0;flex-wrap:wrap;gap:0;padding:8px 0}.brand img{width:185px}.nav-links{position:static;left:auto;transform:none;order:3;width:100%;justify-content:center;margin:7px 0 0;padding-top:8px;border-top:1px solid var(--line);gap:20px;font-size:.74rem;white-space:nowrap}.button.nav-cta{padding:8px 10px;font-size:.74rem}.hero{min-height:calc(100svh - 104px);padding:42px 0 62px}.hero:after{background:linear-gradient(180deg,rgba(5,13,27,.7),rgba(5,13,27,.58) 50%,rgba(5,13,27,.8))}.hero p{font-size:.95rem}.section{padding:48px 0}.service-grid{grid-template-columns:1fr}.service-card img{height:190px}.coverage-box{padding:21px}.cta{align-items:flex-start;flex-direction:column;padding:24px}.cta h2{font-size:1.45rem}}
   </style>
+
+  <style>
+    /* Match the homepage footer layout and typography on this page. */
+    .id-footer {
+      border-top: 1px solid rgba(132,184,229,.16);
+      padding: 27px 0;
+      color: #8fa5bc;
+      font-size: .78rem;
+      line-height: 1.65;
+    }
+    .id-footer-inner {
+      width: min(1180px, calc(100% - 44px));
+      margin-inline: auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    @media (max-width: 700px) {
+      .id-footer-inner { width: min(100% - 36px, 560px); }
+    }
+  </style>
 </head>
 <body>
   <header class="header" id="top">
