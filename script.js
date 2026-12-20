@@ -110,7 +110,7 @@
       for (let i = 2; i < encoded.length; i += 2) {
         address += String.fromCharCode(Number.parseInt(encoded.slice(i, i + 2), 16) ^ key);
       }
-      if (/^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/.test(address)) {
+      if (/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(address)) {
         window.location.href = 'mailto:' + address;
       }
     });
