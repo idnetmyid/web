@@ -55,7 +55,6 @@
           <a href="#coverage">Coverage</a>
         `;
       }
-      document.querySelector('.id-nav-cta')?.remove();
     }
 
     const pageConfig = JSON.parse(await loadText(`pages/${page}.json`));
