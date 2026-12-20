@@ -75,34 +75,8 @@
 
 <body>
 
-  <!-- NAVIGATION -->
-  <header class="id-nav-wrap">
-    <nav class="id-nav id-container" aria-label="Navigasi utama">
-
-      <a class="brand" href="https://www.idnet.my.id/" aria-label="IDNET.MY.ID beranda">
-      <img src="assets/idnet-logo.webp" alt="IDNET.MY.ID — Connecting The World">
-      </a>
-
-      <button class="id-menu-btn" id="idMenuBtn" aria-label="Buka menu" aria-expanded="false">
-        ☰
-      </button>
-
-      <div class="id-nav-links" id="idNavLinks">
-        <a href="#home">Home</a>
-        <a href="#about">About</a>
-        <a href="#services">Services</a>
-        <a href="#products">Products</a>
-        <a href="#expertise">Expertise</a>
-        <a href="#portfolio">Portfolio</a>
-        <a href="#contact">Contact</a>
-      </div>
-
-      <a class="id-btn ghost id-nav-cta" href="#contact">
-        Let’s Connect <span>↗</span>
-      </a>
-
-    </nav>
-  </header>
+  <!-- Shared site header -->
+  <div data-site-header></div>
 
   <main>
 
@@ -753,23 +727,11 @@
 
   </main>
 
-  <!-- FOOTER -->
-  <footer class="id-footer">
-    <div class="id-container id-footer-inner">
-
-      <span>
-        © <span id="idYear"></span> IDNET.MY.ID. All rights reserved.
-      </span>
-
-      <span>
-        Technology &amp; IT Infrastructure Solutions · Connecting The World
-      </span>
-
-    </div>
-  </footer>
+  <!-- Shared site footer -->
+  <div data-site-footer></div>
 
   <!-- SLIDER & NAVIGATION JAVASCRIPT -->
-  <script src="script.js" defer></script>
+  <script src="site-layout.js" defer></script>
 
 <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"a525e6bdbe964101b0c3cb15c0e6340d","r":1,"spa":2}' crossorigin="anonymous"></script>
 </body>
