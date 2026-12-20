@@ -6,7 +6,7 @@
   const slider = document.getElementById('idSlider');
   if (slider) {
     const slides = Array.from(slider.querySelectorAll('.id-slide'));
-    const dots = Array.from(slider.querySelectorAll('.id-dot'));
+    const dots = Array.from(document.querySelectorAll('#idDots .id-dot'));
     const counter = document.getElementById('idCounter');
     const prev = document.getElementById('idPrev');
     const next = document.getElementById('idNext');

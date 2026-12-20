@@ -23,6 +23,7 @@
   <meta property="og:url" content="https://www.idnet.my.id/layanan-internet.html">
   <meta property="og:image" content="https://www.idnet.my.id/assets/og-idnet.jpg">
   <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
+  <link rel="stylesheet" href="style.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
@@ -43,9 +44,18 @@
     .button.outline{background:rgba(5,13,27,.48);color:var(--text);border-color:var(--line)}
     .button.nav-cta{padding:12px 19px;border-radius:10px;font-size:.92rem;transition:border-color .2s,background .2s,color .2s,box-shadow .2s}
     .button.nav-cta:hover{border-color:var(--cyan);background:rgba(39,139,255,.12);box-shadow:0 0 18px rgba(39,213,238,.2)}
-    .hero{position:relative;display:flex;align-items:center;min-height:calc(100svh - 76px);overflow:hidden;padding:56px 0 78px;background:#050d1b url("assets/banners/banner-1.jpg") center/cover no-repeat}
-    .hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(5,13,27,.96),rgba(5,13,27,.68) 58%,rgba(5,13,27,.2));pointer-events:none}
-    .hero-inner{position:relative;z-index:1;width:100%;max-width:var(--max);margin-inline:auto}
+    .hero{position:relative;display:flex;align-items:center;min-height:calc(100svh - 76px);overflow:hidden;padding:56px 0 78px;background:#050d1b url("assets/home/banner-1.jpg") center/cover no-repeat}
+    .hero:after{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(5,13,27,.88),rgba(5,13,27,.55) 58%,rgba(5,13,27,.2));pointer-events:none}
+    .hero-media{position:absolute;inset:0;z-index:0}
+    .hero-slider-track{position:absolute;inset:0;overflow:hidden;background:#050d1b}
+    .hero-slider-track .id-slide img{width:100%;height:100%;object-fit:cover}
+    .hero-slider-track .id-slide-caption{left:auto;right:5%;bottom:22px;max-width:36%;text-align:right}
+    .hero-slider-controls{position:absolute;z-index:3;left:22px;right:22px;bottom:18px;padding:0;align-items:center}
+    .hero-slider-controls .id-slider-arrows button{width:32px;height:32px;border:1px solid rgba(255,255,255,.4);border-radius:50%;background:rgba(4,16,30,.7);color:#fff;cursor:pointer}
+    .hero-slider-controls .id-dots{display:flex;gap:7px}
+    .hero-slider-controls .id-dot{width:7px;height:7px;border:0;border-radius:9px;padding:0;background:#8da4bb;cursor:pointer}
+    .hero-slider-controls .id-dot.active{width:23px;background:#27d5ee}
+    .hero-inner{position:relative;z-index:2;width:100%;max-width:var(--max);margin-inline:auto}
     .kicker{display:block;color:var(--cyan);font-size:.72rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase}
     h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;line-height:1.2}
     h1{max-width:700px;margin:15px 0 18px;font-size:clamp(2.6rem,4.4vw,3.9rem);letter-spacing:-.055em}
@@ -87,47 +97,26 @@
     .footer{padding:24px 0;border-top:1px solid var(--line);color:#8fa5bc;font-size:.8rem}
     .footer-inner{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
     @media(max-width:800px){.nav-links{gap:14px;font-size:.76rem}.service-grid{grid-template-columns:1fr 1fr}.coverage-layout{grid-template-columns:1fr}}
-    @media(max-width:600px){html{scroll-padding-top:104px}.container{width:min(100% - 32px,var(--max))}.nav{min-height:0;flex-wrap:wrap;gap:0;padding:8px 0}.brand img{width:185px}.nav-links{position:static;left:auto;transform:none;order:3;width:100%;justify-content:center;margin:7px 0 0;padding-top:8px;border-top:1px solid var(--line);gap:20px;font-size:.74rem;white-space:nowrap}.button.nav-cta{padding:8px 10px;font-size:.74rem}.hero{min-height:calc(100svh - 104px);padding:42px 0 62px}.hero:after{background:linear-gradient(180deg,rgba(5,13,27,.7),rgba(5,13,27,.58) 50%,rgba(5,13,27,.8))}.hero p{font-size:.95rem}.section{padding:48px 0}.service-grid{grid-template-columns:1fr}.service-card img{height:190px}.coverage-box{padding:21px}.cta{align-items:flex-start;flex-direction:column;padding:24px}.cta h2{font-size:1.45rem}}
+    @media(max-width:600px){html{scroll-padding-top:104px}.container{width:min(100% - 32px,var(--max))}.nav{min-height:0;flex-wrap:wrap;gap:0;padding:8px 0}.brand img{width:185px}.nav-links{position:static;left:auto;transform:none;order:3;width:100%;justify-content:center;margin:7px 0 0;padding-top:8px;border-top:1px solid var(--line);gap:20px;font-size:.74rem;white-space:nowrap}.button.nav-cta{padding:8px 10px;font-size:.74rem}.hero{min-height:calc(100svh - 76px);padding:42px 0 62px}.hero-slider-controls{left:12px;right:12px;bottom:12px}.hero-slider-track .id-slide-caption{right:12px;bottom:55px;max-width:75%}.hero:after{background:linear-gradient(180deg,rgba(5,13,27,.7),rgba(5,13,27,.58) 50%,rgba(5,13,27,.8))}.hero p{font-size:.95rem}.section{padding:48px 0}.service-grid{grid-template-columns:1fr}.service-card img{height:190px}.coverage-box{padding:21px}.cta{align-items:flex-start;flex-direction:column;padding:24px}.cta h2{font-size:1.45rem}}
   </style>
 
-  <style>
-    /* Match the homepage footer layout and typography on this page. */
-    .id-footer {
-      border-top: 1px solid rgba(132,184,229,.16);
-      padding: 27px 0;
-      color: #8fa5bc;
-      font-size: .78rem;
-      line-height: 1.65;
-    }
-    .id-footer-inner {
-      width: min(1180px, calc(100% - 44px));
-      margin-inline: auto;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 20px;
-      flex-wrap: wrap;
-    }
-    @media (max-width: 700px) {
-      .id-footer-inner { width: min(100% - 36px, 560px); }
-    }
-  </style>
 </head>
-<body>
-  <header class="header" id="top">
-    <nav class="container nav" aria-label="Navigasi layanan internet">
-      <a class="brand" href="/#home" aria-label="IDNET.MY.ID beranda"><img src="assets/idnet-logo.webp" alt="IDNET.MY.ID — Connecting The World"></a>
-      <div class="nav-links">
-        <a href="/#home">Home</a>
-        <a href="#services">Layanan</a>
-        <a href="#coverage">Cakupan</a>
-      </div>
-      <a class="button outline nav-cta" href="/#contact">Let&rsquo;s Connect <span>↗</span></a>
-    </nav>
-  </header>
+<body data-page="layanan-internet">
+  <div data-site-header></div>
 
   <main>
     <section class="hero">
+      <div class="hero-media" aria-label="Banner layanan internet IDNET">
+        <div class="hero-slider-track" id="idSlider"></div>
+        <div class="id-slider-controls hero-slider-controls">
+          <div class="id-slider-arrows">
+            <button type="button" id="idPrev" aria-label="Banner sebelumnya">←</button>
+            <button type="button" id="idNext" aria-label="Banner berikutnya">→</button>
+          </div>
+          <div class="id-dots" id="idDots" aria-label="Pilih banner"></div>
+          <span class="id-counter" id="idCounter">01 / 01</span>
+        </div>
+      </div>
       <div class="container hero-inner">
         <span class="kicker">IDNET Internet &amp; Connectivity</span>
         <h1>Internet lancar untuk <span>aktivitas Anda.</span></h1>
@@ -148,7 +137,7 @@
         </div>
         <div class="service-grid">
           <article class="service-card" id="wifi-hotspot">
-            <img src="assets/banners/banner-1.jpg" alt="WiFi Hotspot dan paket internet IDNET" loading="lazy">
+            <img src="assets/home/banner-1.jpg" alt="WiFi Hotspot dan paket internet IDNET" loading="lazy">
             <div class="service-content">
               <span class="service-number">01 · WI-FI / HOTSPOT</span>
               <h3>Layanan WiFi / Hotspot</h3>
@@ -164,7 +153,7 @@
             </div>
           </article>
           <article class="service-card" id="fiber-optic">
-            <img src="assets/banners/banner-2.jpg" alt="Paket Fiber Optic IDNET dengan pilihan kecepatan dan biaya bulanan" loading="lazy">
+            <img src="assets/home/banner-2.jpg" alt="Paket Fiber Optic IDNET dengan pilihan kecepatan dan biaya bulanan" loading="lazy">
             <div class="service-content">
               <span class="service-number">02 · FIBER OPTIC</span>
               <h3>Layanan Fiber Optic (FO)</h3>
@@ -181,7 +170,7 @@
             </div>
           </article>
           <article class="service-card" id="b2b">
-            <img src="assets/banners/banner-3.jpg" alt="Paket B2B IDNET dengan layanan internet dan voucher untuk dijual kembali" loading="lazy">
+            <img src="assets/home/banner-3.jpg" alt="Paket B2B IDNET dengan layanan internet dan voucher untuk dijual kembali" loading="lazy">
             <div class="service-content">
               <span class="service-number">03 · B2B VOUCHER</span>
               <h3>Mitra Internet B2B</h3>
@@ -228,19 +217,7 @@
     </section>
   </main>
 
-  <footer class="id-footer">
-    <div class="id-container id-footer-inner">
-
-      <span>
-        © <span id="idYear"></span> IDNET.MY.ID. All rights reserved.
-      </span>
-
-      <span>
-        Technology &amp; IT Infrastructure Solutions · Connecting The World
-      </span>
-
-    </div>
-  </footer>
-  <script>document.getElementById('idYear').textContent=new Date().getFullYear();</script>
+  <div data-site-footer></div>
+  <script src="site-layout.js" defer></script>
 </body>
 </html>
