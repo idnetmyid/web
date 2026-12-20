@@ -59,7 +59,7 @@
 
     html {
       scroll-behavior: smooth;
-      scroll-padding-top: 76px;
+      scroll-padding-top: 90px;
     }
 
     body {
@@ -833,7 +833,7 @@
       }
 
       html {
-        scroll-padding-top: 68px;
+        scroll-padding-top: 82px;
       }
 
       .id-nav {
