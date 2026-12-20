@@ -1,86 +1,104 @@
-const toggle = document.querySelector('.menu-toggle');
-const nav = document.querySelector('.nav');
+/* IDNET.MY.ID — shared site interactions */
+(() => {
+  'use strict';
 
-if (toggle && nav) {
-  toggle.addEventListener('click', () => {
-    const open = nav.classList.toggle('open');
-    toggle.setAttribute('aria-expanded', String(open));
-  });
+  // Homepage hero carousel
+  const slider = document.getElementById('idSlider');
+  if (slider) {
+    const slides = Array.from(slider.querySelectorAll('.id-slide'));
+    const dots = Array.from(slider.querySelectorAll('.id-dot'));
+    const counter = document.getElementById('idCounter');
+    const prev = document.getElementById('idPrev');
+    const next = document.getElementById('idNext');
 
-  nav.querySelectorAll('a').forEach(link => {
-    link.addEventListener('click', () => {
-      nav.classList.remove('open');
-      toggle.setAttribute('aria-expanded', 'false');
-    });
-  });
-}
+    if (slides.length) {
+      let current = 0;
+      let timer = null;
+      const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-const year = document.getElementById('year');
-if (year) {
-  year.textContent = new Date().getFullYear();
-}
+      const show = (index) => {
+        current = (index + slides.length) % slides.length;
+        slides.forEach((slide, i) => {
+          const active = i === current;
+          slide.classList.toggle('active', active);
+          slide.setAttribute('aria-hidden', String(!active));
+        });
+        dots.forEach((dot, i) => {
+          const active = i === current;
+          dot.classList.toggle('active', active);
+          dot.setAttribute('aria-pressed', String(active));
+        });
+        if (counter) {
+          counter.textContent = `${String(current + 1).padStart(2, '0')} / ${String(slides.length).padStart(2, '0')}`;
+        }
+      };
 
+      const stop = () => {
+        if (timer !== null) window.clearInterval(timer);
+        timer = null;
+      };
+      const start = () => {
+        stop();
+        if (!reduceMotion && slides.length > 1) {
+          timer = window.setInterval(() => show(current + 1), 5500);
+        }
+      };
 
-// Three-image promotional banner carousel
-const slider = document.querySelector('[data-slider]');
+      prev?.addEventListener('click', () => { show(current - 1); start(); });
+      next?.addEventListener('click', () => { show(current + 1); start(); });
+      dots.forEach((dot, i) => dot.addEventListener('click', () => { show(i); start(); }));
 
-if (slider) {
-  const slides = [...slider.querySelectorAll('.banner-slide')];
-  const dots = [...slider.querySelectorAll('.banner-dot')];
-  const current = slider.querySelector('[data-current]');
-  const prev = slider.querySelector('.banner-prev');
-  const next = slider.querySelector('.banner-next');
-
-  if (slides.length > 0 && current && prev && next) {
-    let active = 0;
-    let timer;
-
-    const show = (index) => {
-      active = (index + slides.length) % slides.length;
-
-      slides.forEach((slide, i) => {
-        const selected = i === active;
-        slide.classList.toggle('is-active', selected);
-        slide.setAttribute('aria-hidden', String(!selected));
+      slider.addEventListener('mouseenter', stop);
+      slider.addEventListener('mouseleave', start);
+      slider.addEventListener('focusin', stop);
+      slider.addEventListener('focusout', (event) => {
+        if (!slider.contains(event.relatedTarget)) start();
       });
 
-      dots.forEach((dot, i) => {
-        const selected = i === active;
-        dot.classList.toggle('is-active', selected);
-        dot.setAttribute('aria-pressed', String(selected));
-      });
+      let touchStartX = null;
+      slider.addEventListener('touchstart', (event) => {
+        touchStartX = event.changedTouches[0]?.clientX ?? null;
+      }, { passive: true });
+      slider.addEventListener('touchend', (event) => {
+        if (touchStartX === null) return;
+        const touchEndX = event.changedTouches[0]?.clientX ?? touchStartX;
+        const delta = touchEndX - touchStartX;
+        touchStartX = null;
+        if (Math.abs(delta) > 45) {
+          show(current + (delta < 0 ? 1 : -1));
+          start();
+        }
+      }, { passive: true });
 
-      current.textContent = String(active + 1).padStart(2, '0');
-    };
-
-    const stop = () => clearInterval(timer);
-    const start = () => {
-      stop();
-      timer = setInterval(() => show(active + 1), 5500);
-    };
-
-    prev.addEventListener('click', () => {
-      show(active - 1);
+      show(0);
       start();
-    });
-
-    next.addEventListener('click', () => {
-      show(active + 1);
-      start();
-    });
-
-    dots.forEach((dot, i) => {
-      dot.addEventListener('click', () => {
-        show(i);
-        start();
-      });
-    });
-
-    slider.addEventListener('mouseenter', stop);
-    slider.addEventListener('mouseleave', start);
-    slider.addEventListener('focusin', stop);
-    slider.addEventListener('focusout', start);
-
-    start();
+    }
   }
-}
+
+  // Mobile navigation
+  const menuButton = document.getElementById('idMenuBtn');
+  const navLinks = document.getElementById('idNavLinks');
+  if (menuButton && navLinks) {
+    const closeMenu = () => {
+      navLinks.classList.remove('open');
+      menuButton.setAttribute('aria-expanded', 'false');
+      menuButton.textContent = '☰';
+    };
+
+    menuButton.addEventListener('click', () => {
+      const open = navLinks.classList.toggle('open');
+      menuButton.setAttribute('aria-expanded', String(open));
+      menuButton.textContent = open ? '✕' : '☰';
+    });
+    navLinks.querySelectorAll('a').forEach((link) => {
+      link.addEventListener('click', closeMenu);
+    });
+    document.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape') closeMenu();
+    });
+  }
+
+  // Dynamic copyright year (both pages)
+  const year = document.getElementById('idYear') || document.getElementById('year');
+  if (year) year.textContent = String(new Date().getFullYear());
+})();
