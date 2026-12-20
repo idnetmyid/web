@@ -45,6 +45,19 @@
       loadComponent('[data-site-footer]', 'components/footer.html')
     ]);
 
+    // Use a smaller navigation menu on the services page.
+    if (page === 'layanan-internet') {
+      const navLinks = document.getElementById('idNavLinks');
+      if (navLinks) {
+        navLinks.innerHTML = `
+          <a href="https://www.idnet.my.id/">Home</a>
+          <a href="#services">Service</a>
+          <a href="#coverage">Coverage</a>
+        `;
+      }
+      document.querySelector('.id-nav-cta')?.remove();
+    }
+
     const pageConfig = JSON.parse(await loadText(`pages/${page}.json`));
     renderHeroSlides(pageConfig.heroSlides);
 
