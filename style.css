@@ -732,6 +732,162 @@
       object-fit: cover;
     }
 
+    .id-project-image-trigger {
+      position: relative;
+      display: block;
+      width: 100%;
+      height: 100%;
+      padding: 0;
+      border: 0;
+      background: transparent;
+      cursor: pointer;
+      text-align: left;
+    }
+
+    .id-project-image-trigger img {
+      transition: transform .35s ease;
+    }
+
+    .id-project-image-trigger:hover img {
+      transform: scale(1.045);
+    }
+
+    .id-project-image-hint {
+      position: absolute;
+      right: 12px;
+      bottom: 12px;
+      padding: 7px 10px;
+      border: 1px solid rgba(255,255,255,.2);
+      border-radius: 7px;
+      color: #fff;
+      background: rgba(4,12,24,.78);
+      font-size: .7rem;
+      opacity: 0;
+      transform: translateY(4px);
+      transition: opacity .2s, transform .2s;
+    }
+
+    .id-project-image-trigger:hover .id-project-image-hint,
+    .id-project-image-trigger:focus-visible .id-project-image-hint {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .id-project-modal-open {
+      overflow: hidden;
+    }
+
+    .id-project-modal[hidden] {
+      display: none;
+    }
+
+    .id-project-modal {
+      position: fixed;
+      z-index: 9999;
+      inset: 0;
+      display: grid;
+      place-items: center;
+      padding: 24px;
+    }
+
+    .id-project-modal-backdrop {
+      position: absolute;
+      inset: 0;
+      background: rgba(2,8,18,.82);
+      backdrop-filter: blur(7px);
+    }
+
+    .id-project-modal-panel {
+      position: relative;
+      z-index: 1;
+      display: grid;
+      grid-template-columns: minmax(0, 1.1fr) minmax(280px, .9fr);
+      width: min(900px, 100%);
+      max-height: min(680px, 90vh);
+      overflow: auto;
+      border: 1px solid rgba(94,170,224,.3);
+      border-radius: 18px;
+      background: linear-gradient(145deg, #10243d, #071426);
+      box-shadow: 0 24px 80px rgba(0,0,0,.45);
+    }
+
+    .id-project-modal-image-wrap {
+      min-height: 300px;
+      background: rgba(39,139,255,.12);
+    }
+
+    .id-project-modal-image {
+      display: block;
+      width: 100%;
+      height: 100%;
+      min-height: 300px;
+      max-height: 580px;
+      object-fit: cover;
+    }
+
+    .id-project-modal-content {
+      align-self: center;
+      padding: 38px 30px;
+    }
+
+    .id-project-modal-content h2 {
+      margin: 4px 0 13px;
+      font: 700 clamp(1.35rem, 2.5vw, 1.8rem) 'Space Grotesk', sans-serif;
+      line-height: 1.35;
+    }
+
+    .id-project-modal-description {
+      margin: 0;
+      color: var(--id-muted);
+      font-size: .9rem;
+      line-height: 1.75;
+    }
+
+    .id-project-modal-location {
+      margin: 20px 0 0;
+      padding-top: 15px;
+      border-top: 1px solid var(--id-line);
+      color: #d6e8f8;
+      font-size: .82rem;
+    }
+
+    .id-project-modal-close {
+      position: absolute;
+      z-index: 2;
+      top: 12px;
+      right: 12px;
+      width: 38px;
+      height: 38px;
+      border: 1px solid rgba(255,255,255,.25);
+      border-radius: 50%;
+      color: #fff;
+      background: rgba(4,12,24,.8);
+      font-size: 1.6rem;
+      line-height: 1;
+      cursor: pointer;
+    }
+
+    @media (max-width: 700px) {
+      .id-project-modal {
+        padding: 14px;
+      }
+
+      .id-project-modal-panel {
+        grid-template-columns: 1fr;
+        max-height: 92vh;
+      }
+
+      .id-project-modal-image-wrap,
+      .id-project-modal-image {
+        min-height: 190px;
+        max-height: 34vh;
+      }
+
+      .id-project-modal-content {
+        padding: 24px 21px;
+      }
+    }
+
     .id-project-image-placeholder {
       display: none;
       position: absolute;
