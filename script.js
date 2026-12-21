@@ -75,6 +75,96 @@
     }
   }
 
+  // Recent projects carousel
+  const projectTrack = document.getElementById('idProjectTrack');
+  if (projectTrack) {
+    fetch('pages/recentproject.json', { cache: 'no-cache' })
+      .then((response) => {
+        if (!response.ok) throw new Error('Unable to load recent projects');
+        return response.json();
+      })
+      .then(({ projects = [] }) => {
+        if (!projects.length) return;
+        projectTrack.innerHTML = projects.map((project, index) => `
+          <article class="id-project-card">
+            <div class="id-project-image">
+              <img src="${project.image}" alt="${project.imageAlt || project.name}" loading="lazy">
+              <span class="id-project-image-placeholder" aria-hidden="true">Project image<br>coming soon</span>
+            </div>
+            <div class="id-project-content">
+              <span class="id-project-category">${project.category}</span>
+              <h3>${project.name}</h3>
+              <p class="id-project-description">${project.description}</p>
+              <p class="id-project-location"><span aria-hidden="true">⌖</span> ${project.location}</p>
+            </div>
+          </article>`).join('');
+
+        projectTrack.querySelectorAll('.id-project-image img').forEach((image) => {
+          image.addEventListener('error', () => {
+            image.hidden = true;
+            image.parentElement.classList.add('is-empty');
+          });
+          image.addEventListener('load', () => {
+            image.parentElement.classList.remove('is-empty');
+          });
+          if (image.complete && image.naturalWidth === 0) {
+            image.hidden = true;
+            image.parentElement.classList.add('is-empty');
+          }
+        });
+
+        const previous = document.getElementById('idProjectPrev');
+        const following = document.getElementById('idProjectNext');
+        const counter = document.getElementById('idProjectCounter');
+        let index = 0;
+        let timer = null;
+        const visibleCount = () => window.matchMedia('(max-width: 700px)').matches ? 1 : window.matchMedia('(max-width: 900px)').matches ? 2 : 3;
+        const maxIndex = () => Math.max(0, projects.length - visibleCount());
+        const render = () => {
+          index = Math.min(index, maxIndex());
+          const card = projectTrack.querySelector('.id-project-card');
+          const gap = Number.parseFloat(getComputedStyle(projectTrack).columnGap) || 0;
+          if (card) projectTrack.style.transform = `translateX(-${index * (card.getBoundingClientRect().width + gap)}px)`;
+          if (counter) counter.textContent = `${String(index + 1).padStart(2, '0')} / ${String(projects.length).padStart(2, '0')}`;
+          if (previous) previous.disabled = projects.length <= visibleCount();
+          if (following) following.disabled = projects.length <= visibleCount();
+        };
+        const move = (step) => {
+          index = index >= maxIndex() && step > 0 ? 0 : index <= 0 && step < 0 ? maxIndex() : Math.max(0, Math.min(maxIndex(), index + step));
+          render();
+        };
+        const stop = () => { if (timer) window.clearInterval(timer); timer = null; };
+        const start = () => {
+          stop();
+          if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches && projects.length > visibleCount()) {
+            timer = window.setInterval(() => move(1), 5000);
+          }
+        };
+        previous?.addEventListener('click', () => { move(-1); start(); });
+        following?.addEventListener('click', () => { move(1); start(); });
+        projectTrack.parentElement.addEventListener('mouseenter', stop);
+        projectTrack.parentElement.addEventListener('mouseleave', start);
+        projectTrack.parentElement.addEventListener('focusin', stop);
+        projectTrack.parentElement.addEventListener('focusout', (event) => {
+          if (!projectTrack.parentElement.contains(event.relatedTarget)) start();
+        });
+        let touchStart = null;
+        projectTrack.parentElement.addEventListener('touchstart', (event) => {
+          touchStart = event.changedTouches[0]?.clientX ?? null;
+        }, { passive: true });
+        projectTrack.parentElement.addEventListener('touchend', (event) => {
+          if (touchStart === null) return;
+          const delta = (event.changedTouches[0]?.clientX ?? touchStart) - touchStart;
+          touchStart = null;
+          if (Math.abs(delta) > 45) { move(delta < 0 ? 1 : -1); start(); }
+        }, { passive: true });
+        window.addEventListener('resize', render);
+        render();
+        start();
+      })
+      .catch((error) => console.error('Recent projects could not be loaded:', error));
+  }
+
   // Mobile navigation
   const menuButton = document.getElementById('idMenuBtn');
   const navLinks = document.getElementById('idNavLinks');
