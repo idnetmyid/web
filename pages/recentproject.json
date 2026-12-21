@@ -1,0 +1,76 @@
+{
+  "projects": [
+    {
+      "name": "Pembuatan Sistem RKPD Online",
+      "description": "Pengembangan sistem informasi RKPD Online untuk mendukung penyusunan dan pengelolaan rencana kerja pemerintah daerah.",
+      "location": "Kota Tasikmalaya",
+      "category": "System Development",
+      "image": "assets/recentproject/project-1.jpg",
+      "imageAlt": "Sistem RKPD Online"
+    },
+    {
+      "name": "Pengembangan Sistem JDIH",
+      "description": "Pengembangan sistem informasi dokumentasi dan jaringan informasi hukum untuk mendukung akses informasi produk hukum daerah.",
+      "location": "Kabupaten Tasikmalaya",
+      "category": "System Development",
+      "image": "assets/recentproject/project-2.jpg",
+      "imageAlt": "Sistem informasi JDIH"
+    },
+    {
+      "name": "Portal Resmi DPRD",
+      "description": "Pengembangan portal informasi resmi untuk mendukung publikasi kegiatan dan informasi kelembagaan DPRD.",
+      "location": "Kabupaten Tasikmalaya",
+      "category": "Web Development",
+      "image": "assets/recentproject/project-3.jpg",
+      "imageAlt": "Portal resmi DPRD"
+    },
+    {
+      "name": "Sistem Informasi Terstruktur",
+      "description": "Pengembangan sistem informasi terstruktur untuk mendukung pengelolaan data dan kebutuhan perencanaan daerah.",
+      "location": "Kota Tasikmalaya",
+      "category": "System Development",
+      "image": "assets/recentproject/project-4.jpg",
+      "imageAlt": "Sistem informasi terstruktur"
+    },
+    {
+      "name": "Portal Web Pemerintah Daerah",
+      "description": "Pengembangan portal web untuk penyampaian informasi dan layanan data pembangunan daerah.",
+      "location": "Kota Tasikmalaya",
+      "category": "Web Development",
+      "image": "assets/recentproject/project-5.jpg",
+      "imageAlt": "Portal web pemerintah daerah"
+    },
+    {
+      "name": "Sistem Informasi Manajemen Penanggulangan Kemiskinan",
+      "description": "Pengembangan sistem informasi untuk mendukung pengelolaan data dan program penanggulangan kemiskinan daerah.",
+      "location": "Kabupaten Tasikmalaya",
+      "category": "System Development",
+      "image": "assets/recentproject/project-6.jpg",
+      "imageAlt": "Sistem informasi manajemen penanggulangan kemiskinan"
+    },
+    {
+      "name": "Pemeliharaan Jaringan & Sistem",
+      "description": "Pendampingan teknis, pemeliharaan, dan dukungan operasional jaringan serta sistem informasi.",
+      "location": "Kota Tasikmalaya",
+      "category": "Network & IT Infrastructure",
+      "image": "assets/recentproject/project-7.jpg",
+      "imageAlt": "Pemeliharaan jaringan dan sistem"
+    },
+    {
+      "name": "Sistem POS Perusahaan",
+      "description": "Pengembangan sistem Point of Sale untuk mendukung proses transaksi dan operasional usaha.",
+      "location": "CV Jakarta Jaya",
+      "category": "System Development",
+      "image": "assets/recentproject/project-8.jpg",
+      "imageAlt": "Sistem POS perusahaan"
+    },
+    {
+      "name": "Portal Web & Sistem Informasi",
+      "description": "Pengembangan portal web dan sistem informasi untuk mendukung kebutuhan informasi serta pengelolaan program daerah.",
+      "location": "Kota Tasikmalaya",
+      "category": "Web Development",
+      "image": "assets/recentproject/project-9.jpg",
+      "imageAlt": "Portal web dan sistem informasi"
+    }
+  ]
+}
