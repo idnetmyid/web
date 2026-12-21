@@ -159,10 +159,10 @@
         projectTrack.querySelectorAll('.id-project-image img').forEach((image) => {
           image.addEventListener('error', () => {
             image.hidden = true;
-            image.parentElement.classList.add('is-empty');
+            image.closest('.id-project-image')?.classList.add('is-empty');
           });
           image.addEventListener('load', () => {
-            image.parentElement.classList.remove('is-empty');
+            image.closest('.id-project-image')?.classList.remove('is-empty');
           });
           if (image.complete && image.naturalWidth === 0) {
             image.hidden = true;
