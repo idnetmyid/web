@@ -88,9 +88,10 @@
         projectTrack.innerHTML = projects.map((project, index) => `
           <article class="id-project-card">
             <div class="id-project-image">
-              <a href="${project.image}" target="_blank" rel="noopener" aria-label="Lihat foto ${project.name} ukuran penuh">
+              <button type="button" class="id-project-image-trigger" aria-label="Lihat detail project: ${project.name}">
                 <img src="${project.image}" alt="${project.imageAlt || project.name}" loading="lazy">
-              </a>
+                <span class="id-project-image-hint">Lihat detail project <span aria-hidden="true">↗</span></span>
+              </button>
               <span class="id-project-image-placeholder" aria-hidden="true">Project image<br>coming soon</span>
             </div>
             <div class="id-project-content">
@@ -100,6 +101,60 @@
               <p class="id-project-location"><span aria-hidden="true">⌖</span> ${project.location}</p>
             </div>
           </article>`).join('');
+
+        // Project detail popup
+        const modal = document.createElement('div');
+        modal.className = 'id-project-modal';
+        modal.hidden = true;
+        modal.setAttribute('role', 'dialog');
+        modal.setAttribute('aria-modal', 'true');
+        modal.setAttribute('aria-labelledby', 'idProjectModalTitle');
+        modal.innerHTML = `
+          <div class="id-project-modal-backdrop" data-project-modal-close></div>
+          <div class="id-project-modal-panel" role="document">
+            <button type="button" class="id-project-modal-close" aria-label="Tutup detail project" data-project-modal-close>×</button>
+            <div class="id-project-modal-image-wrap"><img class="id-project-modal-image" alt=""></div>
+            <div class="id-project-modal-content">
+              <span class="id-project-category" id="idProjectModalCategory"></span>
+              <h2 id="idProjectModalTitle"></h2>
+              <p class="id-project-modal-description"></p>
+              <p class="id-project-modal-location"></p>
+            </div>
+          </div>`;
+        document.body.appendChild(modal);
+        const modalImage = modal.querySelector('.id-project-modal-image');
+        const modalCategory = modal.querySelector('#idProjectModalCategory');
+        const modalTitle = modal.querySelector('#idProjectModalTitle');
+        const modalDescription = modal.querySelector('.id-project-modal-description');
+        const modalLocation = modal.querySelector('.id-project-modal-location');
+        const closeModal = () => {
+          modal.hidden = true;
+          document.body.classList.remove('id-project-modal-open');
+        };
+        const openModal = (project, trigger) => {
+          modalImage.src = project.image || '';
+          modalImage.alt = project.imageAlt || project.name || '';
+          modalCategory.textContent = project.category || '';
+          modalTitle.textContent = project.name || '';
+          modalDescription.textContent = project.description || '';
+          modalLocation.textContent = project.location ? '⌖  ' + project.location : '';
+          modal.hidden = false;
+          document.body.classList.add('id-project-modal-open');
+          modal.querySelector('.id-project-modal-close').focus();
+          modal.dataset.returnFocus = trigger ? 'true' : 'false';
+        };
+        projectTrack.querySelectorAll('.id-project-image-trigger').forEach((trigger, projectIndex) => {
+          trigger.addEventListener('click', () => openModal(projects[projectIndex], trigger));
+        });
+        modal.querySelectorAll('[data-project-modal-close]').forEach((element) => {
+          element.addEventListener('click', closeModal);
+        });
+        modal.addEventListener('click', (event) => {
+          if (event.target === modal) closeModal();
+        });
+        document.addEventListener('keydown', (event) => {
+          if (!modal.hidden && event.key === 'Escape') closeModal();
+        });
 
         projectTrack.querySelectorAll('.id-project-image img').forEach((image) => {
           image.addEventListener('error', () => {
