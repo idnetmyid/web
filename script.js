@@ -88,7 +88,9 @@
         projectTrack.innerHTML = projects.map((project, index) => `
           <article class="id-project-card">
             <div class="id-project-image">
-              <img src="${project.image}" alt="${project.imageAlt || project.name}" loading="lazy">
+              <a href="${project.image}" target="_blank" rel="noopener" aria-label="Lihat foto ${project.name} ukuran penuh">
+                <img src="${project.image}" alt="${project.imageAlt || project.name}" loading="lazy">
+              </a>
               <span class="id-project-image-placeholder" aria-hidden="true">Project image<br>coming soon</span>
             </div>
             <div class="id-project-content">
