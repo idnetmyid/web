@@ -245,24 +245,6 @@
     });
   }
 
-  // Contact email: decode only after the visitor clicks, avoiding a /cdn-cgi/ email-protection URL.
-  const contactEmail = document.getElementById('idContactEmail');
-  if (contactEmail) {
-    contactEmail.addEventListener('click', (event) => {
-      event.preventDefault();
-      const encoded = contactEmail.dataset.emailCode || '';
-      if (encoded.length < 4 || encoded.length % 2 !== 0) return;
-      const key = Number.parseInt(encoded.slice(0, 2), 16);
-      let address = '';
-      for (let i = 2; i < encoded.length; i += 2) {
-        address += String.fromCharCode(Number.parseInt(encoded.slice(i, i + 2), 16) ^ key);
-      }
-      if (/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(address)) {
-        window.location.href = 'mailto:' + address;
-      }
-    });
-  }
-
   // Dynamic copyright year (both pages)
   const year = document.getElementById('idYear') || document.getElementById('year');
   if (year) year.textContent = String(new Date().getFullYear());

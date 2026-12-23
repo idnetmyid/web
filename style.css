@@ -1061,6 +1061,13 @@
       flex-wrap: wrap;
     }
 
+    .id-footer-email {
+      -webkit-user-select: none;
+      user-select: none;
+      color: #b5c8dc;
+      overflow-wrap: anywhere;
+    }
+
     /* TABLET */
 
     @media (max-width: 900px) {
